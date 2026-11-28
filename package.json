@@ -1,6 +1,6 @@
 {
   "name": "@aoshizuku/pi-effort",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "type": "module",
   "description": "Arrow-key effort slider for pi: pick the thinking level with left/right, same levels as /thinking",
